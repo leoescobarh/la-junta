@@ -1,6 +1,6 @@
 globalThis.JuntaPriceSnapshot = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:29:50Z",
+  "generatedAt": "2026-12-18T16:23:01Z",
   "maxAgeHours": 24,
   "stores": {
     "jumbo": {
@@ -8,7 +8,7 @@ globalThis.JuntaPriceSnapshot = {
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "http",
-      "checkedAt": "2026-12-18T08:29:50Z",
+      "checkedAt": "2026-12-18T16:23:01Z",
       "configured": 23,
       "status": "partial",
       "products": {
@@ -18,7 +18,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 8,
           "unit": "un",
           "fingerprint": "f4945c1e9097aeb9837807f5",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "vtex",
@@ -38,7 +38,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "un",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:17Z",
+            "fetchedAt": "2026-12-18T08:29:50Z",
             "fingerprint": "f4945c1e9097aeb9837807f5"
           },
           "price": 1990,
@@ -47,7 +47,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:29:50Z"
+          "fetchedAt": "2026-12-18T16:23:01Z"
         },
         "vienesa": {
           "ingredientId": "vienesa",
@@ -55,7 +55,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 20,
           "unit": "un",
           "fingerprint": "6ec3cb245e0666579194abf4",
-          "checkedAt": "2026-12-18T08:29:56Z",
+          "checkedAt": "2026-12-18T16:23:07Z",
           "attempts": [
             {
               "source": "vtex",
@@ -75,7 +75,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "un",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:23Z",
+            "fetchedAt": "2026-12-18T08:29:56Z",
             "fingerprint": "6ec3cb245e0666579194abf4"
           },
           "price": 3590,
@@ -84,7 +84,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:29:56Z"
+          "fetchedAt": "2026-12-18T16:23:07Z"
         },
         "mayo": {
           "ingredientId": "mayo",
@@ -92,7 +92,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "769811c49c55ebd7528a058b",
-          "checkedAt": "2026-12-18T08:30:00Z",
+          "checkedAt": "2026-12-18T16:23:11Z",
           "attempts": [
             {
               "source": "vtex",
@@ -112,7 +112,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:26Z",
+            "fetchedAt": "2026-12-18T08:30:00Z",
             "fingerprint": "769811c49c55ebd7528a058b"
           },
           "price": 3630,
@@ -121,7 +121,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:00Z"
+          "fetchedAt": "2026-12-18T16:23:11Z"
         },
         "arroz": {
           "ingredientId": "arroz",
@@ -129,7 +129,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "4e33da3179e18384e64aa440",
-          "checkedAt": "2026-12-18T08:30:06Z",
+          "checkedAt": "2026-12-18T16:23:15Z",
           "attempts": [
             {
               "source": "vtex",
@@ -149,7 +149,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:31Z",
+            "fetchedAt": "2026-12-18T08:30:06Z",
             "fingerprint": "4e33da3179e18384e64aa440"
           },
           "price": 2390,
@@ -158,7 +158,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:06Z"
+          "fetchedAt": "2026-12-18T16:23:15Z"
         },
         "pasta": {
           "ingredientId": "pasta",
@@ -166,7 +166,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "69e887450d3bcf53916f31bd",
-          "checkedAt": "2026-12-18T08:30:10Z",
+          "checkedAt": "2026-12-18T16:23:18Z",
           "attempts": [
             {
               "source": "vtex",
@@ -186,7 +186,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:35Z",
+            "fetchedAt": "2026-12-18T08:30:10Z",
             "fingerprint": "69e887450d3bcf53916f31bd"
           },
           "price": 1050,
@@ -195,7 +195,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:10Z"
+          "fetchedAt": "2026-12-18T16:23:18Z"
         },
         "tomate": {
           "ingredientId": "tomate",
@@ -203,7 +203,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-18T08:30:16Z",
+          "checkedAt": "2026-12-18T16:23:22Z",
           "attempts": [
             {
               "source": "known-product",
@@ -220,7 +220,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:40Z",
+            "fetchedAt": "2026-12-18T08:30:16Z",
             "fingerprint": "e3cca02f81031920d077665b"
           },
           "price": 2090,
@@ -229,7 +229,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:16Z"
+          "fetchedAt": "2026-12-18T16:23:22Z"
         },
         "palta": {
           "ingredientId": "palta",
@@ -237,7 +237,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-18T08:30:18Z",
+          "checkedAt": "2026-12-18T16:23:24Z",
           "attempts": [
             {
               "source": "known-product",
@@ -254,7 +254,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:43Z",
+            "fetchedAt": "2026-12-18T08:30:18Z",
             "fingerprint": "e12c67fe1743d836c8014bd2"
           },
           "price": 3990,
@@ -263,7 +263,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:18Z"
+          "fetchedAt": "2026-12-18T16:23:24Z"
         },
         "vacuno": {
           "ingredientId": "vacuno",
@@ -271,7 +271,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2.2,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-18T08:30:21Z",
+          "checkedAt": "2026-12-18T16:23:26Z",
           "attempts": [
             {
               "source": "known-product",
@@ -288,7 +288,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:44Z",
+            "fetchedAt": "2026-12-18T08:30:21Z",
             "fingerprint": "64caf6ce013eb40d0a5af08f"
           },
           "price": 46178,
@@ -297,7 +297,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:21Z"
+          "fetchedAt": "2026-12-18T16:23:26Z"
         },
         "pollo": {
           "ingredientId": "pollo",
@@ -305,7 +305,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-18T08:30:22Z",
+          "checkedAt": "2026-12-18T16:23:28Z",
           "attempts": [
             {
               "source": "known-product",
@@ -322,7 +322,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:46Z",
+            "fetchedAt": "2026-12-18T08:30:22Z",
             "fingerprint": "49e52faf64f515b748ab79b7"
           },
           "price": 6990,
@@ -331,7 +331,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:22Z"
+          "fetchedAt": "2026-12-18T16:23:28Z"
         },
         "chorizo": {
           "ingredientId": "chorizo",
@@ -339,7 +339,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-18T08:30:26Z",
+          "checkedAt": "2026-12-18T16:23:30Z",
           "attempts": [
             {
               "source": "known-product",
@@ -356,7 +356,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:49Z",
+            "fetchedAt": "2026-12-18T08:30:26Z",
             "fingerprint": "9722d59c712caa16829e98c0"
           },
           "price": 7990,
@@ -365,7 +365,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:26Z"
+          "fetchedAt": "2026-12-18T16:23:30Z"
         },
         "carbon": {
           "ingredientId": "carbon",
@@ -373,7 +373,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-18T08:30:27Z",
+          "checkedAt": "2026-12-18T16:23:33Z",
           "attempts": [
             {
               "source": "known-product",
@@ -390,7 +390,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:51Z",
+            "fetchedAt": "2026-12-18T08:30:27Z",
             "fingerprint": "8c55ecdf2d45be005ba88c4e"
           },
           "price": 3990,
@@ -399,7 +399,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:27Z"
+          "fetchedAt": "2026-12-18T16:23:33Z"
         },
         "sal": {
           "ingredientId": "sal",
@@ -407,7 +407,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-18T08:30:29Z",
+          "checkedAt": "2026-12-18T16:23:34Z",
           "attempts": [
             {
               "source": "known-product",
@@ -416,7 +416,7 @@ globalThis.JuntaPriceSnapshot = {
             }
           ],
           "lastValid": {
-            "price": 1050,
+            "price": 1090,
             "currency": "CLP",
             "productName": "Sal Lobos Fina Yodada Doypack 1 kg",
             "productUrl": "https://www.jumbo.cl/sal-fina-lobos-doypack-1-kg-yodada/p",
@@ -424,7 +424,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:54Z",
+            "fetchedAt": "2026-12-18T08:30:29Z",
             "fingerprint": "ca88a1da0c9e5f09ad084b7d"
           },
           "price": 1090,
@@ -433,7 +433,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:29Z"
+          "fetchedAt": "2026-12-18T16:23:34Z"
         },
         "queso": {
           "ingredientId": "queso",
@@ -441,7 +441,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-18T08:30:31Z",
+          "checkedAt": "2026-12-18T16:23:37Z",
           "attempts": [
             {
               "source": "known-product",
@@ -458,7 +458,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:57Z",
+            "fetchedAt": "2026-12-18T08:30:31Z",
             "fingerprint": "ed3aeb3e30da066b7d2b1a6b"
           },
           "price": 3950,
@@ -467,7 +467,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:31Z"
+          "fetchedAt": "2026-12-18T16:23:37Z"
         },
         "jamon": {
           "ingredientId": "jamon",
@@ -475,7 +475,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-18T08:30:33Z",
+          "checkedAt": "2026-12-18T16:23:39Z",
           "attempts": [
             {
               "source": "known-product",
@@ -492,7 +492,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:34:59Z",
+            "fetchedAt": "2026-12-18T08:30:33Z",
             "fingerprint": "d3828a2bab61d49d21e97f53"
           },
           "price": 2690,
@@ -501,7 +501,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:33Z"
+          "fetchedAt": "2026-12-18T16:23:39Z"
         },
         "ketchup": {
           "ingredientId": "ketchup",
@@ -509,7 +509,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-18T08:30:34Z",
+          "checkedAt": "2026-12-18T16:23:42Z",
           "attempts": [
             {
               "source": "known-product",
@@ -526,7 +526,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:01Z",
+            "fetchedAt": "2026-12-18T08:30:34Z",
             "fingerprint": "e62b51deaa3779be372bc949"
           },
           "price": 1950,
@@ -535,7 +535,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:34Z"
+          "fetchedAt": "2026-12-18T16:23:42Z"
         },
         "mostaza": {
           "ingredientId": "mostaza",
@@ -543,7 +543,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-18T08:30:40Z",
+          "checkedAt": "2026-12-18T16:23:43Z",
           "attempts": [
             {
               "source": "known-product",
@@ -560,7 +560,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:03Z",
+            "fetchedAt": "2026-12-18T08:30:40Z",
             "fingerprint": "ca5e5ba0fbed1363c6a89235"
           },
           "price": 1490,
@@ -569,7 +569,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:40Z"
+          "fetchedAt": "2026-12-18T16:23:43Z"
         },
         "papasChips": {
           "ingredientId": "papasChips",
@@ -577,7 +577,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-18T08:30:41Z",
+          "checkedAt": "2026-12-18T16:23:45Z",
           "attempts": [
             {
               "source": "known-product",
@@ -594,7 +594,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:07Z",
+            "fetchedAt": "2026-12-18T08:30:41Z",
             "fingerprint": "b255dffe95ed58a1b69f707f"
           },
           "price": 2490,
@@ -603,7 +603,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:41Z"
+          "fetchedAt": "2026-12-18T16:23:45Z"
         },
         "nachos": {
           "ingredientId": "nachos",
@@ -611,7 +611,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-18T08:30:44Z",
+          "checkedAt": "2026-12-18T16:23:47Z",
           "attempts": [
             {
               "source": "vtex-search",
@@ -650,7 +650,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-18T08:30:50Z",
+          "checkedAt": "2026-12-18T16:23:55Z",
           "attempts": [
             {
               "source": "known-product",
@@ -667,7 +667,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:17Z",
+            "fetchedAt": "2026-12-18T08:30:50Z",
             "fingerprint": "2eb7e0dcf758ca5594fd9ec4"
           },
           "price": 2790,
@@ -676,7 +676,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:50Z"
+          "fetchedAt": "2026-12-18T16:23:55Z"
         },
         "galletaSalada": {
           "ingredientId": "galletaSalada",
@@ -684,7 +684,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-18T08:30:56Z",
+          "checkedAt": "2026-12-18T16:23:58Z",
           "attempts": [
             {
               "source": "known-product",
@@ -701,7 +701,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:20Z",
+            "fetchedAt": "2026-12-18T08:30:56Z",
             "fingerprint": "76bd36626cdfd104e44e39f6"
           },
           "price": 990,
@@ -710,7 +710,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:56Z"
+          "fetchedAt": "2026-12-18T16:23:58Z"
         },
         "bebida": {
           "ingredientId": "bebida",
@@ -718,7 +718,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-18T08:31:00Z",
+          "checkedAt": "2026-12-18T16:23:59Z",
           "attempts": [
             {
               "source": "known-product",
@@ -735,7 +735,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "L",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:23Z",
+            "fetchedAt": "2026-12-18T08:31:00Z",
             "fingerprint": "e368631ac0b88a81f6f9563b"
           },
           "price": 2590,
@@ -744,7 +744,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:31:00Z"
+          "fetchedAt": "2026-12-18T16:23:59Z"
         },
         "agua": {
           "ingredientId": "agua",
@@ -752,7 +752,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-18T08:31:02Z",
+          "checkedAt": "2026-12-18T16:24:01Z",
           "attempts": [
             {
               "source": "known-product",
@@ -769,7 +769,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "L",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:25Z",
+            "fetchedAt": "2026-12-18T08:31:02Z",
             "fingerprint": "3bf2d1397844a53378224352"
           },
           "price": 1190,
@@ -778,7 +778,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:31:02Z"
+          "fetchedAt": "2026-12-18T16:24:01Z"
         },
         "hielo": {
           "ingredientId": "hielo",
@@ -786,7 +786,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-18T08:31:05Z",
+          "checkedAt": "2026-12-18T16:24:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -803,7 +803,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-18T01:35:27Z",
+            "fetchedAt": "2026-12-18T08:31:05Z",
             "fingerprint": "65723e07b1c4ba8ffd2d3b07"
           },
           "price": 1590,
@@ -812,7 +812,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:31:05Z"
+          "fetchedAt": "2026-12-18T16:24:03Z"
         }
       }
     },
@@ -821,7 +821,7 @@ globalThis.JuntaPriceSnapshot = {
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "http",
-      "checkedAt": "2026-12-18T08:29:50Z",
+      "checkedAt": "2026-12-18T16:23:01Z",
       "configured": 23,
       "status": "error",
       "products": {
@@ -831,7 +831,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 8,
           "unit": "un",
           "fingerprint": "11378b10dcf592f4cafb4599",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -866,7 +866,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 20,
           "unit": "un",
           "fingerprint": "5da6c1d901c617cccecb6b76",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -901,7 +901,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "82efdfcb029f80a4cbffa6fc",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -936,7 +936,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "413a78522433b815fd706bea",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -971,7 +971,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "a9718cb484a4d00492fc86d0",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1006,7 +1006,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "6d1b9755c3c40bc444e599c1",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1041,7 +1041,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "7b958ee2400a2df3a253b2c4",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1058,7 +1058,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1075,7 +1075,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e0de8ddc1c7b4fbbc1ef0a4e",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1092,7 +1092,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "85a43690d154ff8a13c1fab0",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1127,7 +1127,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "1aef129be6f8715b4c70ad78",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1144,7 +1144,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "320826d42d32a171b06c21ad",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1161,7 +1161,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1178,7 +1178,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "a5e8eefe6f74a34440406b91",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1213,7 +1213,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "57a26ddfdd8dd04e6742cbdd",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1248,7 +1248,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "48fac4a8da5f8e2306e985fb",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1265,7 +1265,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1282,7 +1282,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1299,7 +1299,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1316,7 +1316,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1333,7 +1333,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1350,7 +1350,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1367,7 +1367,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1385,7 +1385,7 @@ globalThis.JuntaPriceSnapshot = {
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "http",
-      "checkedAt": "2026-12-18T08:29:50Z",
+      "checkedAt": "2026-12-18T16:23:01Z",
       "configured": 23,
       "status": "error",
       "products": {
@@ -1395,7 +1395,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 8,
           "unit": "un",
           "fingerprint": "b2bb8f210bf3a2668b7faaa3",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -1430,7 +1430,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 20,
           "unit": "un",
           "fingerprint": "f5d31745f56805b9d25f399b",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1465,7 +1465,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "fee5a640eecf8d4f821ce1df",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1500,7 +1500,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ec5616479e8bb94a101f2b89",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1517,7 +1517,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "adae243cdb659ee4ea5fff10",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1552,7 +1552,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1587,7 +1587,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1622,7 +1622,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1639,7 +1639,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1674,7 +1674,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1709,7 +1709,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1744,7 +1744,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1779,7 +1779,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1814,7 +1814,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1849,7 +1849,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1866,7 +1866,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1883,7 +1883,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1900,7 +1900,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1917,7 +1917,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1934,7 +1934,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1951,7 +1951,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -1986,7 +1986,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -2021,7 +2021,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:02Z",
           "attempts": [
             {
               "source": "sync",
@@ -2057,7 +2057,7 @@ globalThis.JuntaPriceSnapshot = {
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "chromium",
-      "checkedAt": "2026-12-18T08:29:50Z",
+      "checkedAt": "2026-12-18T16:23:01Z",
       "configured": 23,
       "status": "error",
       "products": {
@@ -2067,7 +2067,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 8,
           "unit": "un",
           "fingerprint": "b2bb8f210bf3a2668b7faaa3",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2076,7 +2076,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "vienesa": {
           "ingredientId": "vienesa",
@@ -2084,7 +2084,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 20,
           "unit": "un",
           "fingerprint": "f5d31745f56805b9d25f399b",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2093,7 +2093,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "mayo": {
           "ingredientId": "mayo",
@@ -2101,7 +2101,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "fee5a640eecf8d4f821ce1df",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2110,7 +2110,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "arroz": {
           "ingredientId": "arroz",
@@ -2118,7 +2118,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ec5616479e8bb94a101f2b89",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2127,7 +2127,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "pasta": {
           "ingredientId": "pasta",
@@ -2135,7 +2135,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "adae243cdb659ee4ea5fff10",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2144,7 +2144,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "tomate": {
           "ingredientId": "tomate",
@@ -2152,7 +2152,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2161,7 +2161,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "palta": {
           "ingredientId": "palta",
@@ -2169,7 +2169,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2178,7 +2178,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "vacuno": {
           "ingredientId": "vacuno",
@@ -2186,7 +2186,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2195,7 +2195,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "pollo": {
           "ingredientId": "pollo",
@@ -2203,7 +2203,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2212,7 +2212,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "chorizo": {
           "ingredientId": "chorizo",
@@ -2220,7 +2220,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2229,7 +2229,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "carbon": {
           "ingredientId": "carbon",
@@ -2237,7 +2237,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2246,7 +2246,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "sal": {
           "ingredientId": "sal",
@@ -2254,7 +2254,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2263,7 +2263,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "queso": {
           "ingredientId": "queso",
@@ -2271,7 +2271,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2280,7 +2280,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "jamon": {
           "ingredientId": "jamon",
@@ -2288,7 +2288,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2297,7 +2297,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "ketchup": {
           "ingredientId": "ketchup",
@@ -2305,7 +2305,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2314,7 +2314,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "mostaza": {
           "ingredientId": "mostaza",
@@ -2322,7 +2322,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2331,7 +2331,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "papasChips": {
           "ingredientId": "papasChips",
@@ -2339,7 +2339,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2348,7 +2348,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "nachos": {
           "ingredientId": "nachos",
@@ -2356,7 +2356,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2365,7 +2365,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "frutosSecos": {
           "ingredientId": "frutosSecos",
@@ -2373,7 +2373,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2382,7 +2382,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "galletaSalada": {
           "ingredientId": "galletaSalada",
@@ -2390,7 +2390,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2399,7 +2399,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "bebida": {
           "ingredientId": "bebida",
@@ -2407,7 +2407,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2416,7 +2416,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "agua": {
           "ingredientId": "agua",
@@ -2424,7 +2424,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2433,7 +2433,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         },
         "hielo": {
           "ingredientId": "hielo",
@@ -2441,7 +2441,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-18T08:29:52Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "sync",
@@ -2450,7 +2450,7 @@ globalThis.JuntaPriceSnapshot = {
           ],
           "status": "error",
           "error": "http_403",
-          "message": "La tienda respondió HTTP 403 al navegador."
+          "message": "No se pudo verificar robots.txt: La tienda requiere acceso o ha limitado las consultas."
         }
       }
     },
@@ -2459,7 +2459,7 @@ globalThis.JuntaPriceSnapshot = {
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "chromium",
-      "checkedAt": "2026-12-18T08:29:50Z",
+      "checkedAt": "2026-12-18T16:23:01Z",
       "configured": 23,
       "status": "partial",
       "products": {
@@ -2469,7 +2469,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 8,
           "unit": "un",
           "fingerprint": "6d0d8fe24d83b31205decc08",
-          "checkedAt": "2026-12-18T08:29:50Z",
+          "checkedAt": "2026-12-18T16:23:01Z",
           "attempts": [
             {
               "source": "html-search",
@@ -2540,7 +2540,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 20,
           "unit": "un",
           "fingerprint": "9db35644f4288be00ab0c401",
-          "checkedAt": "2026-12-18T08:30:30Z",
+          "checkedAt": "2026-12-18T16:23:44Z",
           "attempts": [
             {
               "source": "known-product",
@@ -2557,7 +2557,7 @@ globalThis.JuntaPriceSnapshot = {
             "unit": "un",
             "available": true,
             "source": "browser-jsonld",
-            "fetchedAt": "2026-12-18T01:35:03Z",
+            "fetchedAt": "2026-12-18T08:30:30Z",
             "fingerprint": "9db35644f4288be00ab0c401"
           },
           "price": 3590,
@@ -2566,7 +2566,7 @@ globalThis.JuntaPriceSnapshot = {
           "available": true,
           "source": "browser-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-18T08:30:30Z"
+          "fetchedAt": "2026-12-18T16:23:44Z"
         },
         "mayo": {
           "ingredientId": "mayo",
@@ -2574,7 +2574,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "fee5a640eecf8d4f821ce1df",
-          "checkedAt": "2026-12-18T08:30:33Z",
+          "checkedAt": "2026-12-18T16:23:47Z",
           "attempts": [
             {
               "source": "html-search",
@@ -2747,7 +2747,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "c868181ceb5ae37aa94d137c",
-          "checkedAt": "2026-12-18T08:31:47Z",
+          "checkedAt": "2026-12-18T16:25:11Z",
           "attempts": [
             {
               "source": "html-search",
@@ -2914,7 +2914,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "8317007471c8005510ea9ed7",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -2968,7 +2968,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3022,7 +3022,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3076,7 +3076,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1.1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3130,7 +3130,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3184,7 +3184,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3238,7 +3238,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3292,7 +3292,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3346,7 +3346,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3400,7 +3400,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3454,7 +3454,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3486,7 +3486,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3540,7 +3540,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3572,7 +3572,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3604,7 +3604,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3636,7 +3636,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3668,7 +3668,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3700,7 +3700,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3754,7 +3754,7 @@ globalThis.JuntaPriceSnapshot = {
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-18T08:32:53Z",
+          "checkedAt": "2026-12-18T16:26:29Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3805,6 +3805,6 @@ globalThis.JuntaPriceSnapshot = {
       }
     }
   },
-  "runUrl": "https://github.com/leoescobarh/la-junta/actions/runs/50257206543"
+  "runUrl": "https://github.com/leoescobarh/la-junta/actions/runs/50337171128"
 }
 ;
