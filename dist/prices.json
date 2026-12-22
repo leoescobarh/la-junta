@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T06:51:37Z",
+  "generatedAt": "2026-12-22T15:58:24Z",
   "maxAgeHours": 24,
   "stores": {
     "jumbo": {
@@ -8,7 +8,7 @@
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "http",
-      "checkedAt": "2026-12-22T06:51:37Z",
+      "checkedAt": "2026-12-22T15:58:24Z",
       "configured": 23,
       "status": "partial",
       "products": {
@@ -18,7 +18,7 @@
           "pack": 8,
           "unit": "un",
           "fingerprint": "f4945c1e9097aeb9837807f5",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:24Z",
           "attempts": [
             {
               "source": "vtex",
@@ -38,7 +38,7 @@
             "unit": "un",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:33Z",
+            "fetchedAt": "2026-12-22T06:51:37Z",
             "fingerprint": "f4945c1e9097aeb9837807f5"
           },
           "price": 1990,
@@ -47,7 +47,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:51:37Z"
+          "fetchedAt": "2026-12-22T15:58:24Z"
         },
         "vienesa": {
           "ingredientId": "vienesa",
@@ -55,7 +55,7 @@
           "pack": 20,
           "unit": "un",
           "fingerprint": "6ec3cb245e0666579194abf4",
-          "checkedAt": "2026-12-22T06:51:43Z",
+          "checkedAt": "2026-12-22T15:58:29Z",
           "attempts": [
             {
               "source": "vtex",
@@ -75,7 +75,7 @@
             "unit": "un",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:37Z",
+            "fetchedAt": "2026-12-22T06:51:43Z",
             "fingerprint": "6ec3cb245e0666579194abf4"
           },
           "price": 3590,
@@ -84,7 +84,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:51:43Z"
+          "fetchedAt": "2026-12-22T15:58:29Z"
         },
         "mayo": {
           "ingredientId": "mayo",
@@ -92,15 +92,15 @@
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "769811c49c55ebd7528a058b",
-          "checkedAt": "2026-12-22T06:51:47Z",
+          "checkedAt": "2026-12-22T15:58:33Z",
           "attempts": [
             {
               "source": "vtex",
               "status": "http_404"
             },
             {
-              "source": "html",
-              "status": "ok"
+              "source": "sync",
+              "status": "http_404"
             }
           ],
           "lastValid": {
@@ -112,7 +112,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:41Z",
+            "fetchedAt": "2026-12-22T06:51:47Z",
             "fingerprint": "769811c49c55ebd7528a058b"
           },
           "price": 3630,
@@ -120,8 +120,10 @@
           "productName": "Mayonesa Hellmann's Doypack 800 g",
           "available": true,
           "source": "html-jsonld",
-          "status": "ok",
-          "fetchedAt": "2026-12-22T06:51:47Z"
+          "fetchedAt": "2026-12-22T06:51:47Z",
+          "status": "stale",
+          "error": "http_404",
+          "message": "La tienda respondió HTTP 404."
         },
         "arroz": {
           "ingredientId": "arroz",
@@ -129,7 +131,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "4e33da3179e18384e64aa440",
-          "checkedAt": "2026-12-22T06:51:51Z",
+          "checkedAt": "2026-12-22T15:58:37Z",
           "attempts": [
             {
               "source": "vtex",
@@ -149,7 +151,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:47Z",
+            "fetchedAt": "2026-12-22T06:51:51Z",
             "fingerprint": "4e33da3179e18384e64aa440"
           },
           "price": 2390,
@@ -158,7 +160,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:51:51Z"
+          "fetchedAt": "2026-12-22T15:58:37Z"
         },
         "pasta": {
           "ingredientId": "pasta",
@@ -166,7 +168,7 @@
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "69e887450d3bcf53916f31bd",
-          "checkedAt": "2026-12-22T06:51:56Z",
+          "checkedAt": "2026-12-22T15:58:42Z",
           "attempts": [
             {
               "source": "vtex",
@@ -186,7 +188,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:50Z",
+            "fetchedAt": "2026-12-22T06:51:56Z",
             "fingerprint": "69e887450d3bcf53916f31bd"
           },
           "price": 1050,
@@ -195,7 +197,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:51:56Z"
+          "fetchedAt": "2026-12-22T15:58:42Z"
         },
         "tomate": {
           "ingredientId": "tomate",
@@ -203,7 +205,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-22T06:51:59Z",
+          "checkedAt": "2026-12-22T15:58:46Z",
           "attempts": [
             {
               "source": "known-product",
@@ -220,7 +222,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:54Z",
+            "fetchedAt": "2026-12-22T06:51:59Z",
             "fingerprint": "e3cca02f81031920d077665b"
           },
           "price": 2090,
@@ -229,7 +231,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:51:59Z"
+          "fetchedAt": "2026-12-22T15:58:46Z"
         },
         "palta": {
           "ingredientId": "palta",
@@ -237,7 +239,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-22T06:52:03Z",
+          "checkedAt": "2026-12-22T15:58:48Z",
           "attempts": [
             {
               "source": "known-product",
@@ -254,7 +256,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:57Z",
+            "fetchedAt": "2026-12-22T06:52:03Z",
             "fingerprint": "e12c67fe1743d836c8014bd2"
           },
           "price": 3990,
@@ -263,7 +265,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:52:03Z"
+          "fetchedAt": "2026-12-22T15:58:48Z"
         },
         "vacuno": {
           "ingredientId": "vacuno",
@@ -271,26 +273,12 @@
           "pack": 2.2,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-22T06:52:04Z",
+          "checkedAt": "2026-12-22T15:58:49Z",
           "attempts": [
             {
               "source": "known-product",
-              "status": "http_404"
-            },
-            {
-              "source": "vtex-search",
-              "status": "http_404"
-            },
-            {
-              "source": "html-search",
-              "query": "lomo vetado 1 kg",
-              "url": "https://www.jumbo.cl/busqueda?ft=lomo%20vetado%201%20kg",
-              "candidates": 7
-            },
-            {
-              "source": "html-search",
               "status": "ok",
-              "query": "lomo vetado 1 kg"
+              "url": "https://www.jumbo.cl/lomo-vetado-cat-v-40/p"
             }
           ],
           "lastValid": {
@@ -302,7 +290,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:07:58Z",
+            "fetchedAt": "2026-12-22T06:52:04Z",
             "fingerprint": "64caf6ce013eb40d0a5af08f"
           },
           "price": 42878,
@@ -311,7 +299,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:52:04Z"
+          "fetchedAt": "2026-12-22T15:58:49Z"
         },
         "pollo": {
           "ingredientId": "pollo",
@@ -319,7 +307,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-22T06:52:12Z",
+          "checkedAt": "2026-12-22T15:58:52Z",
           "attempts": [
             {
               "source": "known-product",
@@ -336,7 +324,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:00Z",
+            "fetchedAt": "2026-12-22T06:52:12Z",
             "fingerprint": "49e52faf64f515b748ab79b7"
           },
           "price": 6990,
@@ -345,7 +333,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:52:12Z"
+          "fetchedAt": "2026-12-22T15:58:52Z"
         },
         "chorizo": {
           "ingredientId": "chorizo",
@@ -353,7 +341,7 @@
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-22T06:52:14Z",
+          "checkedAt": "2026-12-22T15:58:53Z",
           "attempts": [
             {
               "source": "known-product",
@@ -370,7 +358,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:02Z",
+            "fetchedAt": "2026-12-22T06:52:14Z",
             "fingerprint": "9722d59c712caa16829e98c0"
           },
           "price": 7990,
@@ -379,7 +367,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:52:14Z"
+          "fetchedAt": "2026-12-22T15:58:53Z"
         },
         "carbon": {
           "ingredientId": "carbon",
@@ -387,105 +375,12 @@
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-22T06:52:16Z",
+          "checkedAt": "2026-12-22T15:58:56Z",
           "attempts": [
             {
               "source": "known-product",
-              "status": "http_404"
-            },
-            {
-              "source": "html-search",
-              "query": "carbon vegetal 2.5 kg",
-              "url": "https://www.jumbo.cl/busqueda?ft=carbon%20vegetal%202.5%20kg",
-              "candidates": 6
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/carbon-premium-quincho-25-kg-1721162/p",
-              "status": "http_404",
-              "query": "carbon vegetal 2.5 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/carbon-andes-2-5kg-2054499/p",
-              "status": "http_404",
-              "query": "carbon vegetal 2.5 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/briquetas-de-carbon-dark-fire-dark-fire-1907962/p",
-              "status": "http_404",
-              "query": "carbon vegetal 2.5 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/mix-para-carbonada-minuto-verde-500-g/p",
-              "status": "http_404",
-              "query": "carbon vegetal 2.5 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/arena-champion-cat-2032659/p",
-              "status": "http_404",
-              "query": "carbon vegetal 2.5 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/briqueta-de-carbon-vegetal-5-kg-2030141/p",
-              "status": "http_404",
-              "query": "carbon vegetal 2.5 kg"
-            },
-            {
-              "source": "html-search",
-              "query": "carbon 2 kg",
-              "url": "https://www.jumbo.cl/busqueda?ft=carbon%202%20kg",
-              "candidates": 5
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/carbon-premium-quincho-25-kg-1721162/p",
-              "status": "http_404",
-              "query": "carbon 2 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/briquetas-de-carbon-dark-fire-dark-fire-1907962/p",
-              "status": "no_public_price",
-              "query": "carbon 2 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/arena-champion-cat-2032659/p",
-              "status": "no_public_price",
-              "query": "carbon 2 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/briqueta-de-carbon-vegetal-5-kg-2030141/p",
-              "status": "no_public_price",
-              "query": "carbon 2 kg"
-            },
-            {
-              "source": "html-search",
-              "query": "Carbon 2.5 kg",
-              "url": "https://www.jumbo.cl/busqueda?ft=Carbon%202.5%20kg",
-              "candidates": 4
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/briquetas-de-carbon-dark-fire-dark-fire-1907962/p",
-              "status": "no_public_price",
-              "query": "Carbon 2.5 kg"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/briqueta-de-carbon-vegetal-5-kg-2030141/p",
-              "status": "no_public_price",
-              "query": "Carbon 2.5 kg"
-            },
-            {
-              "source": "sync",
-              "status": "no_matching_public_product"
+              "status": "ok",
+              "url": "https://www.jumbo.cl/carbon-tradicional-2-5-kg-beef-maker-1898800/p"
             }
           ],
           "lastValid": {
@@ -500,15 +395,13 @@
             "fetchedAt": "2026-12-20T18:39:04Z",
             "fingerprint": "8c55ecdf2d45be005ba88c4e"
           },
-          "price": 3990,
+          "price": null,
           "currency": "CLP",
           "productName": "Carbón Beef Maker Tradicional 2.5 kg",
-          "available": true,
+          "available": false,
           "source": "html-jsonld",
-          "fetchedAt": "2026-12-20T18:39:04Z",
-          "status": "stale",
-          "error": "no_matching_public_product",
-          "message": "La búsqueda pública no entregó una ficha con nombre, formato y precio verificables."
+          "status": "unavailable",
+          "fetchedAt": "2026-12-22T15:58:56Z"
         },
         "sal": {
           "ingredientId": "sal",
@@ -516,34 +409,24 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-22T06:52:53Z",
+          "checkedAt": "2026-12-22T15:58:57Z",
           "attempts": [
             {
               "source": "known-product",
-              "status": "http_404"
-            },
-            {
-              "source": "html-search",
-              "query": "sal fina 1 kg",
-              "url": "https://www.jumbo.cl/busqueda?ft=sal%20fina%201%20kg",
-              "candidates": 8
-            },
-            {
-              "source": "html-search",
               "status": "ok",
-              "query": "sal fina 1 kg"
+              "url": "https://www.jumbo.cl/sal-fina-lobos-1-kg/p"
             }
           ],
           "lastValid": {
-            "price": 1090,
+            "price": 600,
             "currency": "CLP",
-            "productName": "Sal Lobos Fina Yodada Doypack 1 kg",
-            "productUrl": "https://www.jumbo.cl/sal-fina-lobos-doypack-1-kg-yodada/p",
+            "productName": "Sal Lobos Fina 1 kg",
+            "productUrl": "https://www.jumbo.cl/sal-fina-lobos-1-kg/p",
             "pack": 1,
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:06Z",
+            "fetchedAt": "2026-12-22T06:52:53Z",
             "fingerprint": "ca88a1da0c9e5f09ad084b7d"
           },
           "price": 600,
@@ -552,7 +435,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:52:53Z"
+          "fetchedAt": "2026-12-22T15:58:57Z"
         },
         "queso": {
           "ingredientId": "queso",
@@ -560,40 +443,24 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-22T06:53:00Z",
+          "checkedAt": "2026-12-22T15:59:01Z",
           "attempts": [
             {
               "source": "known-product",
-              "status": "http_404"
-            },
-            {
-              "source": "html-search",
-              "query": "queso gauda laminado 250 g",
-              "url": "https://www.jumbo.cl/busqueda?ft=queso%20gauda%20laminado%20250%20g",
-              "candidates": 5
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/queso-gouda-soprole-dos-alamos-250-g-2/p",
-              "status": "http_404",
-              "query": "queso gauda laminado 250 g"
-            },
-            {
-              "source": "html-search",
               "status": "ok",
-              "query": "queso gauda laminado 250 g"
+              "url": "https://www.jumbo.cl/queso-ranco-colun-laminado-al-vacio-250-g-2/p"
             }
           ],
           "lastValid": {
-            "price": 3950,
+            "price": 3860,
             "currency": "CLP",
-            "productName": "Queso Gauda Soprole Envasado Laminado 250 g",
-            "productUrl": "https://www.jumbo.cl/queso-gouda-soprole-dos-alamos-250-g-2/p",
+            "productName": "Queso Gauda Ranco Colun Laminado 250 g",
+            "productUrl": "https://www.jumbo.cl/queso-ranco-colun-laminado-al-vacio-250-g-2/p",
             "pack": 0.25,
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:08Z",
+            "fetchedAt": "2026-12-22T06:53:00Z",
             "fingerprint": "ed3aeb3e30da066b7d2b1a6b"
           },
           "price": 3860,
@@ -602,7 +469,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:00Z"
+          "fetchedAt": "2026-12-22T15:59:01Z"
         },
         "jamon": {
           "ingredientId": "jamon",
@@ -610,7 +477,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-22T06:53:09Z",
+          "checkedAt": "2026-12-22T15:59:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -627,7 +494,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:10Z",
+            "fetchedAt": "2026-12-22T06:53:09Z",
             "fingerprint": "d3828a2bab61d49d21e97f53"
           },
           "price": 2690,
@@ -636,7 +503,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:09Z"
+          "fetchedAt": "2026-12-22T15:59:03Z"
         },
         "ketchup": {
           "ingredientId": "ketchup",
@@ -644,7 +511,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-22T06:53:10Z",
+          "checkedAt": "2026-12-22T15:59:05Z",
           "attempts": [
             {
               "source": "known-product",
@@ -661,7 +528,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:11Z",
+            "fetchedAt": "2026-12-22T06:53:10Z",
             "fingerprint": "e62b51deaa3779be372bc949"
           },
           "price": 1950,
@@ -670,7 +537,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:10Z"
+          "fetchedAt": "2026-12-22T15:59:05Z"
         },
         "mostaza": {
           "ingredientId": "mostaza",
@@ -678,7 +545,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-22T06:53:12Z",
+          "checkedAt": "2026-12-22T15:59:07Z",
           "attempts": [
             {
               "source": "known-product",
@@ -695,7 +562,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:20Z",
+            "fetchedAt": "2026-12-22T06:53:12Z",
             "fingerprint": "ca5e5ba0fbed1363c6a89235"
           },
           "price": 1690,
@@ -704,7 +571,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:12Z"
+          "fetchedAt": "2026-12-22T15:59:07Z"
         },
         "papasChips": {
           "ingredientId": "papasChips",
@@ -712,7 +579,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-22T06:53:14Z",
+          "checkedAt": "2026-12-22T15:59:09Z",
           "attempts": [
             {
               "source": "known-product",
@@ -729,7 +596,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:26Z",
+            "fetchedAt": "2026-12-22T06:53:14Z",
             "fingerprint": "b255dffe95ed58a1b69f707f"
           },
           "price": 2490,
@@ -738,7 +605,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:14Z"
+          "fetchedAt": "2026-12-22T15:59:09Z"
         },
         "nachos": {
           "ingredientId": "nachos",
@@ -746,8 +613,12 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-22T06:53:16Z",
+          "checkedAt": "2026-12-22T15:59:11Z",
           "attempts": [
+            {
+              "source": "vtex-search",
+              "status": "http_404"
+            },
             {
               "source": "html-search",
               "query": "nachos 200 g",
@@ -781,7 +652,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-22T06:53:22Z",
+          "checkedAt": "2026-12-22T15:59:18Z",
           "attempts": [
             {
               "source": "known-product",
@@ -798,7 +669,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:40Z",
+            "fetchedAt": "2026-12-22T06:53:22Z",
             "fingerprint": "2eb7e0dcf758ca5594fd9ec4"
           },
           "price": 2790,
@@ -807,7 +678,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:22Z"
+          "fetchedAt": "2026-12-22T15:59:18Z"
         },
         "galletaSalada": {
           "ingredientId": "galletaSalada",
@@ -815,46 +686,12 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-22T06:53:24Z",
+          "checkedAt": "2026-12-22T15:59:20Z",
           "attempts": [
             {
               "source": "known-product",
-              "status": "http_404"
-            },
-            {
-              "source": "html-search",
-              "query": "galletas saladas 200 g",
-              "url": "https://www.jumbo.cl/busqueda?ft=galletas%20saladas%20200%20g",
-              "candidates": 3
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/galletas-saladas-snax-original-200-g-1999414/p",
-              "status": "http_404",
-              "query": "galletas saladas 200 g"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/galleta-fam-limon-2096419/p",
-              "status": "http_404",
-              "query": "galletas saladas 200 g"
-            },
-            {
-              "source": "html-product",
-              "url": "https://www.jumbo.cl/galleta-fam-mant-2096418/p",
-              "status": "http_404",
-              "query": "galletas saladas 200 g"
-            },
-            {
-              "source": "html-search",
-              "query": "crackers salados 200 g",
-              "url": "https://www.jumbo.cl/busqueda?ft=crackers%20salados%20200%20g",
-              "candidates": 8
-            },
-            {
-              "source": "html-search",
               "status": "ok",
-              "query": "crackers salados 200 g"
+              "url": "https://www.jumbo.cl/galletas-saladas-snax-original-200-g-1999414/p"
             }
           ],
           "lastValid": {
@@ -866,7 +703,7 @@
             "unit": "kg",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:44Z",
+            "fetchedAt": "2026-12-22T06:53:24Z",
             "fingerprint": "76bd36626cdfd104e44e39f6"
           },
           "price": 990,
@@ -875,7 +712,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:24Z"
+          "fetchedAt": "2026-12-22T15:59:20Z"
         },
         "bebida": {
           "ingredientId": "bebida",
@@ -883,7 +720,7 @@
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-22T06:53:40Z",
+          "checkedAt": "2026-12-22T15:59:22Z",
           "attempts": [
             {
               "source": "known-product",
@@ -900,7 +737,7 @@
             "unit": "L",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:45Z",
+            "fetchedAt": "2026-12-22T06:53:40Z",
             "fingerprint": "e368631ac0b88a81f6f9563b"
           },
           "price": 2590,
@@ -909,7 +746,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:40Z"
+          "fetchedAt": "2026-12-22T15:59:22Z"
         },
         "agua": {
           "ingredientId": "agua",
@@ -917,7 +754,7 @@
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-22T06:53:42Z",
+          "checkedAt": "2026-12-22T15:59:24Z",
           "attempts": [
             {
               "source": "known-product",
@@ -934,7 +771,7 @@
             "unit": "L",
             "available": true,
             "source": "html-jsonld",
-            "fetchedAt": "2026-12-21T23:08:47Z",
+            "fetchedAt": "2026-12-22T06:53:42Z",
             "fingerprint": "3bf2d1397844a53378224352"
           },
           "price": 1190,
@@ -943,7 +780,7 @@
           "available": true,
           "source": "html-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:53:42Z"
+          "fetchedAt": "2026-12-22T15:59:24Z"
         },
         "hielo": {
           "ingredientId": "hielo",
@@ -951,7 +788,7 @@
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-22T06:53:43Z",
+          "checkedAt": "2026-12-22T15:59:26Z",
           "attempts": [
             {
               "source": "known-product",
@@ -971,13 +808,13 @@
             "fetchedAt": "2026-12-19T14:23:53Z",
             "fingerprint": "65723e07b1c4ba8ffd2d3b07"
           },
-          "price": null,
+          "price": 1590,
           "currency": "CLP",
           "productName": "Hielo Ice Monkey 2 kg",
-          "available": false,
+          "available": true,
           "source": "html-jsonld",
-          "status": "unavailable",
-          "fetchedAt": "2026-12-22T06:53:43Z"
+          "status": "ok",
+          "fetchedAt": "2026-12-22T15:59:26Z"
         }
       }
     },
@@ -986,7 +823,7 @@
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "http",
-      "checkedAt": "2026-12-22T06:51:37Z",
+      "checkedAt": "2026-12-22T15:58:24Z",
       "configured": 23,
       "status": "error",
       "products": {
@@ -996,7 +833,7 @@
           "pack": 8,
           "unit": "un",
           "fingerprint": "11378b10dcf592f4cafb4599",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:24Z",
           "attempts": [
             {
               "source": "sync",
@@ -1031,7 +868,7 @@
           "pack": 20,
           "unit": "un",
           "fingerprint": "5da6c1d901c617cccecb6b76",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1066,7 +903,7 @@
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "82efdfcb029f80a4cbffa6fc",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1101,7 +938,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "413a78522433b815fd706bea",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1136,7 +973,7 @@
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "a9718cb484a4d00492fc86d0",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1171,7 +1008,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "6d1b9755c3c40bc444e599c1",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1206,7 +1043,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "7b958ee2400a2df3a253b2c4",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1223,7 +1060,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1240,7 +1077,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e0de8ddc1c7b4fbbc1ef0a4e",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1257,7 +1094,7 @@
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "85a43690d154ff8a13c1fab0",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1292,7 +1129,7 @@
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "1aef129be6f8715b4c70ad78",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1309,7 +1146,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "320826d42d32a171b06c21ad",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1326,7 +1163,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1343,7 +1180,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "a5e8eefe6f74a34440406b91",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1378,7 +1215,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "57a26ddfdd8dd04e6742cbdd",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1413,7 +1250,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "48fac4a8da5f8e2306e985fb",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1430,7 +1267,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1447,7 +1284,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1464,7 +1301,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1481,7 +1318,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1498,7 +1335,7 @@
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1515,7 +1352,7 @@
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1532,7 +1369,7 @@
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-22T06:51:38Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1550,7 +1387,7 @@
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "http",
-      "checkedAt": "2026-12-22T06:51:37Z",
+      "checkedAt": "2026-12-22T15:58:24Z",
       "configured": 23,
       "status": "error",
       "products": {
@@ -1560,7 +1397,7 @@
           "pack": 8,
           "unit": "un",
           "fingerprint": "b2bb8f210bf3a2668b7faaa3",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:24Z",
           "attempts": [
             {
               "source": "sync",
@@ -1595,7 +1432,7 @@
           "pack": 20,
           "unit": "un",
           "fingerprint": "f5d31745f56805b9d25f399b",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1630,7 +1467,7 @@
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "fee5a640eecf8d4f821ce1df",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1665,7 +1502,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ec5616479e8bb94a101f2b89",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1682,7 +1519,7 @@
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "adae243cdb659ee4ea5fff10",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1717,7 +1554,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1752,7 +1589,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1787,7 +1624,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1804,7 +1641,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1839,7 +1676,7 @@
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1874,7 +1711,7 @@
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1909,7 +1746,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1944,7 +1781,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -1979,7 +1816,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2014,7 +1851,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2031,7 +1868,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2048,7 +1885,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2065,7 +1902,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2082,7 +1919,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2099,7 +1936,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2116,7 +1953,7 @@
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2151,7 +1988,7 @@
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2186,7 +2023,7 @@
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:25Z",
           "attempts": [
             {
               "source": "sync",
@@ -2222,7 +2059,7 @@
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "chromium",
-      "checkedAt": "2026-12-22T06:51:37Z",
+      "checkedAt": "2026-12-22T15:58:24Z",
       "configured": 23,
       "status": "error",
       "products": {
@@ -2232,7 +2069,7 @@
           "pack": 8,
           "unit": "un",
           "fingerprint": "b2bb8f210bf3a2668b7faaa3",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:24Z",
           "attempts": [
             {
               "source": "sync",
@@ -2249,7 +2086,7 @@
           "pack": 20,
           "unit": "un",
           "fingerprint": "f5d31745f56805b9d25f399b",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2266,7 +2103,7 @@
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "fee5a640eecf8d4f821ce1df",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2283,7 +2120,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ec5616479e8bb94a101f2b89",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2300,7 +2137,7 @@
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "adae243cdb659ee4ea5fff10",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2317,7 +2154,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2334,7 +2171,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2351,7 +2188,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2368,7 +2205,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2385,7 +2222,7 @@
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2402,7 +2239,7 @@
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2419,7 +2256,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2436,7 +2273,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2453,7 +2290,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2470,7 +2307,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2487,7 +2324,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2504,7 +2341,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2521,7 +2358,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2538,7 +2375,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2555,7 +2392,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2572,7 +2409,7 @@
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2589,7 +2426,7 @@
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2606,7 +2443,7 @@
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-22T06:51:39Z",
+          "checkedAt": "2026-12-22T15:58:27Z",
           "attempts": [
             {
               "source": "sync",
@@ -2624,7 +2461,7 @@
       "currency": "CLP",
       "scope": "Precio web público sin ubicación ni sesión. Productos y formatos indicados; confirmar stock, condiciones y despacho.",
       "engine": "chromium",
-      "checkedAt": "2026-12-22T06:51:37Z",
+      "checkedAt": "2026-12-22T15:58:24Z",
       "configured": 23,
       "status": "partial",
       "products": {
@@ -2634,7 +2471,7 @@
           "pack": 8,
           "unit": "un",
           "fingerprint": "6d0d8fe24d83b31205decc08",
-          "checkedAt": "2026-12-22T06:51:37Z",
+          "checkedAt": "2026-12-22T15:58:24Z",
           "attempts": [
             {
               "source": "html-search",
@@ -2705,7 +2542,7 @@
           "pack": 20,
           "unit": "un",
           "fingerprint": "9db35644f4288be00ab0c401",
-          "checkedAt": "2026-12-22T06:52:25Z",
+          "checkedAt": "2026-12-22T15:59:12Z",
           "attempts": [
             {
               "source": "known-product",
@@ -2722,7 +2559,7 @@
             "unit": "un",
             "available": true,
             "source": "browser-jsonld",
-            "fetchedAt": "2026-12-21T23:08:16Z",
+            "fetchedAt": "2026-12-22T06:52:25Z",
             "fingerprint": "9db35644f4288be00ab0c401"
           },
           "price": 3590,
@@ -2731,7 +2568,7 @@
           "available": true,
           "source": "browser-jsonld",
           "status": "ok",
-          "fetchedAt": "2026-12-22T06:52:25Z"
+          "fetchedAt": "2026-12-22T15:59:12Z"
         },
         "mayo": {
           "ingredientId": "mayo",
@@ -2739,7 +2576,7 @@
           "pack": 0.8,
           "unit": "kg",
           "fingerprint": "fee5a640eecf8d4f821ce1df",
-          "checkedAt": "2026-12-22T06:52:29Z",
+          "checkedAt": "2026-12-22T15:59:15Z",
           "attempts": [
             {
               "source": "html-search",
@@ -2912,7 +2749,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "c868181ceb5ae37aa94d137c",
-          "checkedAt": "2026-12-22T06:54:01Z",
+          "checkedAt": "2026-12-22T16:00:45Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3079,7 +2916,7 @@
           "pack": 0.4,
           "unit": "kg",
           "fingerprint": "8317007471c8005510ea9ed7",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3133,7 +2970,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e3cca02f81031920d077665b",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3187,7 +3024,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "e12c67fe1743d836c8014bd2",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3241,7 +3078,7 @@
           "pack": 1.1,
           "unit": "kg",
           "fingerprint": "64caf6ce013eb40d0a5af08f",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3295,7 +3132,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "49e52faf64f515b748ab79b7",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3349,7 +3186,7 @@
           "pack": 0.5,
           "unit": "kg",
           "fingerprint": "9722d59c712caa16829e98c0",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3403,7 +3240,7 @@
           "pack": 2.5,
           "unit": "kg",
           "fingerprint": "8c55ecdf2d45be005ba88c4e",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3457,7 +3294,7 @@
           "pack": 1,
           "unit": "kg",
           "fingerprint": "ca88a1da0c9e5f09ad084b7d",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3511,7 +3348,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ed3aeb3e30da066b7d2b1a6b",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3565,7 +3402,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "d3828a2bab61d49d21e97f53",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3619,7 +3456,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "e62b51deaa3779be372bc949",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3651,7 +3488,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "ca5e5ba0fbed1363c6a89235",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3705,7 +3542,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "b255dffe95ed58a1b69f707f",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3737,7 +3574,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "5dacb403dc3db661a3bc3cc3",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3769,7 +3606,7 @@
           "pack": 0.25,
           "unit": "kg",
           "fingerprint": "2eb7e0dcf758ca5594fd9ec4",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3801,7 +3638,7 @@
           "pack": 0.2,
           "unit": "kg",
           "fingerprint": "76bd36626cdfd104e44e39f6",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3833,7 +3670,7 @@
           "pack": 2,
           "unit": "L",
           "fingerprint": "e368631ac0b88a81f6f9563b",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "html-search",
@@ -3865,7 +3702,7 @@
           "pack": 1.5,
           "unit": "L",
           "fingerprint": "3bf2d1397844a53378224352",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3919,7 +3756,7 @@
           "pack": 2,
           "unit": "kg",
           "fingerprint": "65723e07b1c4ba8ffd2d3b07",
-          "checkedAt": "2026-12-22T06:55:19Z",
+          "checkedAt": "2026-12-22T16:02:03Z",
           "attempts": [
             {
               "source": "known-product",
@@ -3970,5 +3807,5 @@
       }
     }
   },
-  "runUrl": "https://github.com/leoescobarh/la-junta/actions/runs/50994228523"
+  "runUrl": "https://github.com/leoescobarh/la-junta/actions/runs/51102683238"
 }
